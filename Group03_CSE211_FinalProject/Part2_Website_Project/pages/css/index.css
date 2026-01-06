@@ -1,0 +1,391 @@
+/*
+   ID & Name:        223103525 & Eyad Ahmed Seif
+   Course:           CSE211 Web Programming
+   Assignment:       Course Project
+   Date:             ----/----/------
+   Description:      The purpose of this .css is to style
+                     the page(s) in course project
+*/
+
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= STYLE GUIDE =================
+   Primary:   #4f46e5
+   Secondary: #1e1b4b
+   Accent:    #f97316
+   Background:#f5f7fb
+   Card:      #ffffff
+   Text:      #1f2933
+================================================ */
+
+html {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f7fb;
+  color: #1f2933;
+  line-height: 1.7;
+}
+
+/* ================= HEADER ================= */
+header {
+  background: linear-gradient(135deg, #4f46e5, #1e1b4b);
+  color: #ffffff;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo img {
+  width: 85px;
+  height: 85px;
+  border-radius: 8px;
+  border: 2px solid #f97316;
+  padding: 5px;
+  background-color: white;
+}
+
+.logo h1 {
+  font-size: 2.8rem;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ================= NAVIGATION ================= */
+#main-navigation ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+#main-navigation a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 0.3s ease;
+}
+
+#main-navigation a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #f97316;
+  transition: width 0.3s ease;
+}
+
+#main-navigation a:hover {
+  color: #f97316;
+}
+
+#main-navigation a:hover::after {
+  width: 100%;
+}
+
+/* ================= MAIN ================= */
+main {
+  padding: 3rem 2rem;
+}
+
+main > section:first-child {
+  max-width: 900px;
+  margin-bottom: 3rem;
+}
+
+main h2 {
+  color: #1e1b4b;
+  margin-bottom: 0.6rem;
+}
+
+/* ================= LAYOUT ================= */
+.content-wrapper {
+  display: flex;
+  gap: 2.5rem;
+  align-items: flex-start;
+}
+
+/* ================= EVENTS ================= */
+.events-listing {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.event {
+  background-color: #ffffff;
+  padding: 1.8rem;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.event:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+}
+
+.event h3 {
+  color: #4f46e5;
+  margin-bottom: 0.6rem;
+}
+
+.event p {
+  margin-bottom: 0.4rem;
+}
+
+.event figure {
+  margin: 1.2rem 0;
+}
+
+.event img {
+  width: 60%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 12px;
+  border: 3px solid #000000;
+  display: block;
+  margin: 0 auto;
+  background-color: #f8fafc;
+}
+
+.event figcaption {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 0.3rem;
+  text-align: center;
+}
+
+.event video {
+  width: 100%;
+  max-height: 250px;
+  margin: 1rem 0;
+  border-radius: 12px;
+  display: block;
+  background-color: transparent;
+}
+
+/* ================= SEARCH / FILTER ================= */
+.search-filter {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 30px;
+}
+
+.search-filter h2,
+.search-filter h3 {
+  color: #1e1b4b;
+  margin-bottom: 1rem;
+}
+
+/* ================= FORMS ================= */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 2rem;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+button {
+  margin-top: 10px;
+  background-color: #f97316;
+  color: #ffffff;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #ea580c;
+  transform: scale(1.05);
+}
+
+/* ================= LISTS ================= */
+ul,
+ol {
+  padding-left: 1.4rem;
+}
+
+li {
+  margin-bottom: 0.4rem;
+}
+
+dl dt {
+  font-weight: bold;
+}
+
+dl dd {
+  margin-left: 1rem;
+  color: #4b5563;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background-color: #1e1b4b;
+  color: #ffffff;
+  margin-top: 4rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2.5rem;
+}
+
+.footer-content a {
+  color: #f97316;
+  text-decoration: none;
+}
+
+.footer-content a:hover {
+  text-decoration: underline;
+}
+
+.footer-copyright {
+  text-align: center;
+  padding: 1rem;
+  background-color: #020617;
+  font-size: 0.85rem;
+}
+
+/* ================= MEDIA QUERIES ================= */
+
+/* Mobile */
+@media (max-width: 768px) {
+  .content-wrapper {
+    flex-direction: column;
+  }
+
+  #main-navigation ul {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  
+  .logo img {
+    width: 70px;
+    height: 70px;
+  }
+  
+  .logo h1 {
+    font-size: 2.2rem;
+  }
+  
+  .event img {
+    width: 75%;
+    height: 190px;
+    object-fit: contain;
+  }
+  
+  .event video {
+    max-height: 200px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .content-wrapper {
+    gap: 2rem;
+  }
+  
+  .event img {
+    width: 65%;
+    height: 210px;
+    object-fit: contain;
+  }
+  
+  .event video {
+    max-height: 220px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1025px) {
+  body {
+    font-size: 16px;
+  }
+  
+  .event img {
+    width: 60%;
+    height: 220px;
+    object-fit: contain;
+  }
+  
+  .event video {
+    max-height: 250px;
+  }
+}
+
+/* ================= TEAM ================= */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.team-card {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+.team-card h3 {
+  color: #1e1b4b;
+}
+
+.team-card p {
+  color: #4f46e5;
+  font-weight: bold;
+}
+
+.team-email {
+  display: block;
+  margin-top: 0.8rem;
+  color: #f97316;
+  text-decoration: none;
+}

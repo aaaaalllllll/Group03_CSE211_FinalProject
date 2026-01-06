@@ -1,0 +1,168 @@
+<!--
+Group Number: 03
+Team Members:
+- Eyad Ahmed Seif    (223103525)
+- Ali Shaaban        (223105443)
+- Abdelrahman Khaled (223102298)
+- Mazen Elkraf       (23106226) 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ========== META INFORMATION ========== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EventsX - A dynamic and responsive event planner web application">
+  <meta name="keywords" content="Events, Event Planner, Registration, Budget Calculator, EventsX">
+  <meta name="author" content="Mazen Elkraf">
+
+  <title>Events - EventsX</title>
+
+  <!-- ========== CSS LINK ========== -->
+  <link rel="stylesheet" href="css/events.css">
+</head>
+<body>
+
+  <!-- ========== HEADER SECTION ========== -->
+  <header id="site-header">
+    <div class="container">
+      <h1>EventsX</h1>
+      <p>Discover • Experience • Register</p>
+    </div>
+
+    <!-- ========== MAIN NAVIGATION ========== -->
+    <nav id="main-navigation" role="navigation">
+      <ul>
+        <li><a href="../index.html" title="Home Page">Home</a></li>
+        <li><a href="events.html" title="Events Page">Events</a></li>
+        <li><a href="registration.html" title="Registration Page">Registration</a></li>
+        <li><a href="budget-calculator.html" title="Budget Calculator Page">Budget Calculator</a></li>
+        <li><a href="contact.html" title="Contact Us Page">Contact Us</a></li>
+        <li><a href="about.html" title="About Us Page">About Us</a></li>
+        <li>
+          <a href="https://www.gu.edu.eg/"
+             target="_blank"
+             rel="noopener noreferrer"
+             title="University Website">
+             Galala University
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <!-- ========== END HEADER SECTION ========== -->
+
+<!-- ========== BREADCRUMB ========== -->
+<div class="breadcrumb">
+  <div class="container">
+    <a href="../index.html">Home</a> &gt; Events
+  </div>
+</div>
+
+<!-- ========== MAIN ========== -->
+<main>
+  <div class="container">
+
+    <!-- Page Title -->
+    <section class="about-section">
+      <h2>Upcoming Events</h2>
+      <p>
+        Explore a wide range of upcoming events including gaming expos,
+        car shows, historic tours, music concerts, and web development workshops.
+      </p>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters">
+      <div>
+        <label>Category</label>
+        <select id="categoryFilter">
+          <option value="All">All</option>
+          <option value="Gaming">Gaming</option>
+          <option value="Car Show">Car Show</option>
+          <option value="Historic Tour">Historic Tour</option>
+          <option value="Music Concert">Music Concert</option>
+          <option value="Web Development">Web Development</option>
+        </select>
+      </div>
+
+      <div>
+        <label>Location</label>
+        <select id="locationFilter">
+          <option value="All">All</option>
+          <option value="Cairo">Cairo</option>
+          <option value="Alexandria">Alexandria</option>
+          <option value="Giza">Giza</option>
+        </select>
+      </div>
+
+      <div>
+        <label>From Date</label>
+        <input type="date" id="fromDate">
+      </div>
+
+      <div>
+        <label>To Date</label>
+        <input type="date" id="toDate">
+      </div>
+    </section>
+
+    <!-- Events Grid (JS fills this) -->
+    <section>
+      <div id="events" class="events-grid"></div>
+    </section>
+
+  </div>
+</main>
+
+  <!-- ========== FOOTER SECTION ========== -->
+  <footer id="site-footer">
+
+    <div class="footer-content">
+
+      <section class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#" title="Privacy Policy">Privacy Policy</a></li>
+          <li><a href="#" title="Terms of Service">Terms of Service</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-contact">
+        <h3>Contact</h3>
+        <address>
+          Email:
+          <a href="mailto:info@eventsx.com" title="Send Email to EventsX">
+            info@eventsx.com
+          </a>
+        </address>
+      </section>
+
+      <section class="footer-social">
+        <h3>Follow Us</h3>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a> |
+        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a> |
+        <a href="https://www.twitter.com" target="_blank" rel="noopener">Twitter</a>
+      </section>
+    </div>
+
+    <section class="footer-copyright">
+      <p>
+        © 2025 EventsX. All rights reserved.
+        <br>
+        Last Updated:
+        <time datetime="2025-01-05">January 2025</time>
+      </p>
+    </section>
+
+  </footer>
+  <!-- ========== END FOOTER SECTION ========== -->
+
+<!-- ========== JS ========== -->
+<script src="scripts/events.js"></script>
+
+</body>
+</html>

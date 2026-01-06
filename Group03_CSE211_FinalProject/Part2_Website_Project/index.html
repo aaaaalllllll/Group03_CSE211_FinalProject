@@ -1,0 +1,167 @@
+<!--
+Group Number: 03
+Team Members:
+- Eyad Ahmed Seif    (223103525)
+- Ali Shaaban        (223105443)
+- Abdelrahman Khaled (223102298)
+- Mazen Elkraf       (23106226) 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ========== META INFORMATION ========== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EventsX - A dynamic and responsive event planner web application">
+  <meta name="keywords" content="Events, Event Planner, Registration, Budget Calculator, EventsX">
+  <meta name="author" content="Eyad Ahmed Seif">
+
+  <title>Home - EventsX</title>
+
+  <!-- ========== CSS LINK ========== -->
+  <link rel="stylesheet" href="pages/css/index.css">
+</head>
+
+<body>
+
+  <!-- ========== HEADER SECTION ========== -->
+  <header id="site-header">
+    <div class="logo">
+      <img src="pages/images/logo.png" alt="EventsX Logo" title="EventsX Event Planner">
+      <h1>EventsX</h1>
+    </div>
+
+    <!-- ========== MAIN NAVIGATION ========== -->
+    <nav id="main-navigation" role="navigation">
+      <ul>
+        <li><a href="index.html" title="Home Page">Home</a></li>
+        <li><a href="pages/events.html" title="Events Page">Events</a></li>
+        <li><a href="pages/registration.html" title="Registration Page">Registration</a></li>
+        <li><a href="pages/budget-calculator.html" title="Budget Calculator Page">Budget Calculator</a></li>
+        <li><a href="pages/contact.html" title="Contact Us Page">Contact Us</a></li>
+        <li><a href="pages/about.html" title="About Us Page">About Us</a></li>
+        <li>
+          <a href="https://www.gu.edu.eg/"
+             target="_blank"
+             rel="noopener noreferrer"
+             title="University Website">
+             Galala University
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <!-- ========== END HEADER SECTION ========== -->
+
+
+  <!-- ========== MAIN CONTENT SECTION ========== -->
+  <main id="main-content">
+    
+    <!-- ========== INTRODUCTION SECTION ========== -->
+    <section>
+      <h2>Welcome to EventsX</h2>
+      <p>
+        EventsX is a personal event planner platform designed to help users explore upcoming events,
+        register easily, calculate event-related budgets, and manage their event experience efficiently.
+      </p>
+    </section>
+
+    <!-- ========== TWO COLUMN LAYOUT ========== -->
+    <section class="content-wrapper">
+
+      <!-- ========== LEFT COLUMN: EVENT LISTINGS ========== -->
+      <section id="events-listing-container" class="events-listing">
+      </section>
+
+      <!-- ========== RIGHT COLUMN: SEARCH & FILTER ========== -->
+      <aside class="search-filter">
+        <h2>Search & Filter Events</h2>
+
+        <form action="#" method="get">
+          <label for="search" title="Search by event name">Search Event:</label>
+          <input type="text" id="search" name="search" placeholder="Enter event name...">
+
+          <label for="location" title="Filter by location">Location:</label>
+          <input type="text" id="location" name="location" placeholder="Enter location...">
+
+          <button type="button" id="apply-filters">Apply Filters</button>
+        </form>
+
+        <!-- ========== LIST EXAMPLES ========== -->
+        <section>
+          <h3>Why Choose EventsX?</h3>
+          <ul>
+            <li>Easy event registration</li>
+            <li>Dynamic event updates</li>
+            <li>Budget calculation tools</li>
+          </ul>
+
+          <h3>Steps to Join an Event</h3>
+          <ol>
+            <li>Browse events</li>
+            <li>Register online</li>
+            <li>Plan your budget</li>
+          </ol>
+
+          <dl>
+            <dt>Event</dt>
+            <dd>A planned public or social occasion</dd>
+          </dl>
+        </section>
+      </aside>
+
+    </section>
+  </main>
+  <!-- ========== END MAIN CONTENT SECTION ========== -->
+
+
+  <!-- ========== FOOTER SECTION ========== -->
+  <footer id="site-footer">
+
+    <div class="footer-content">
+
+      <section class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="pages/contact.html">Contact Us</a></li>
+          <li><a href="pages/about.html">About Us</a></li>
+          <li><a href="#" title="Privacy Policy">Privacy Policy</a></li>
+          <li><a href="#" title="Terms of Service">Terms of Service</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-contact">
+        <h3>Contact</h3>
+        <address>
+          Email:
+          <a href="mailto:info@eventsx.com" title="Send Email to EventsX">
+            info@eventsx.com
+          </a>
+        </address>
+      </section>
+
+      <section class="footer-social">
+        <h3>Follow Us</h3>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a> |
+        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a> |
+        <a href="https://www.twitter.com" target="_blank" rel="noopener">Twitter</a>
+      </section>
+    </div>
+
+    <section class="footer-copyright">
+      <p>
+        © 2025 EventsX. All rights reserved.
+        <br>
+        Last Updated:
+        <time datetime="2025-01-05">January 2025</time>
+      </p>
+    </section>
+
+  </footer>
+  <!-- ========== END FOOTER SECTION ========== -->
+
+  <script src="pages/scripts/index.js"></script>
+
+</body>
+</html>

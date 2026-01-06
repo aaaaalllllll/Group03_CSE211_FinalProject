@@ -1,0 +1,210 @@
+<!--
+Group Number: 03
+Team Members:
+- Eyad Ahmed Seif    (223103525)
+- Ali Shaaban        (223105443)
+- Abdelrahman Khaled (223102298)
+- Mazen Elkraf       (23106226) 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ========== META INFORMATION ========== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EventsX - A dynamic and responsive event planner web application">
+  <meta name="keywords" content="Events, Event Planner, Registration, Budget Calculator, EventsX">
+  <meta name="author" content="Abdelrahman Khaled">
+
+  <title>Budget Calculator - EventsX</title>
+
+  <!-- ========== CSS LINK ========== -->
+  <link rel="stylesheet" href="css/budget-calculator.css">
+</head>
+<body>
+
+  <!-- ========== HEADER SECTION ========== -->
+  <header id="site-header">
+    <div class="logo">
+      <img src="images/logo.png" alt="EventsX Logo" title="EventsX Event Planner">
+      <h1>EventsX</h1>
+    </div>
+
+    <!-- ========== MAIN NAVIGATION ========== -->
+    <nav id="main-navigation" role="navigation">
+      <ul>
+        <li><a href="../index.html" title="Home Page">Home</a></li>
+        <li><a href="events.html" title="Events Page">Events</a></li>
+        <li><a href="registration.html" title="Registration Page">Registration</a></li>
+        <li><a href="budget-calculator.html" title="Budget Calculator Page">Budget Calculator</a></li>
+        <li><a href="contact.html" title="Contact Us Page">Contact Us</a></li>
+        <li><a href="about.html" title="About Us Page">About Us</a></li>
+        <li>
+          <a href="https://www.gu.edu.eg/"
+             target="_blank"
+             rel="noopener noreferrer"
+             title="University Website">
+             Galala University
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <!-- ========== END HEADER SECTION ========== -->
+
+  <!-- ========== MAIN ========== -->
+  <main class="budget-container">
+
+    <!-- ===== Ticket Calculator ===== -->
+    <section class="budget-card">
+      <h2>Event Ticket Budget</h2>
+
+      <label>Select Event</label>
+      <select id="eventSelect">
+        <option value="" disabled selected>-- Choose Event --</option>
+        <option value="UI/UX Design Sprint" data-price="480">UI/UX Design Sprint (480 EGP)</option>
+        <option value="JavaScript Masterclass" data-price="550">JavaScript Masterclass (550 EGP)</option>
+        <option value="Frontend Workshop" data-price="450">Frontend Workshop (450 EGP)</option>
+        <option value="Web Development Bootcamp" data-price="600">Web Development Bootcamp (600 EGP)</option>
+        <option value="Classical Orchestra" data-price="500">Classical Orchestra (500 EGP)</option>
+        <option value="Jazz Night" data-price="320">Jazz Night (320 EGP)</option>
+        <option value="Rock Festival" data-price="450">Rock Festival (450 EGP)</option>
+        <option value="Live Music Concert" data-price="400">Live Music Concert (400 EGP)</option>
+        <option value="Giza Pyramids Visit" data-price="200">Giza Pyramids Visit (200 EGP)</option>
+        <option value="Alexandria Ancient Tour" data-price="600">Alexandria Ancient Tour (600 EGP)</option>
+        <option value="Islamic Heritage Walk" data-price="180">Islamic Heritage Walk (180 EGP)</option>
+        <option value="Historic Cairo Tour" data-price="150">Historic Cairo Tour (150 EGP)</option>
+        <option value="Super Cars Showcase" data-price="5000">Super Cars Showcase (5000 EGP)</option>
+        <option value="Electric Cars Fair" data-price="200">Electric Cars Fair (200 EGP)</option>
+        <option value="Luxury Auto Expo" data-price="280">Luxury Auto Expo (280 EGP)</option>
+        <option value="Classic Car Show" data-price="220">Classic Car Show (220 EGP)</option>
+        <option value="VR Gaming Night" data-price="1000">VR Gaming Night (1000 EGP)</option>
+        <option value="Esports Tournament" data-price="250">Esports Tournament (250 EGP)</option>
+        <option value="Retro Games Festival" data-price="800">Retro Games Festival (800 EGP)</option>
+        <option value="Gaming Expo Cairo" data-price="500">Gaming Expo Cairo (500 EGP)</option>
+      </select>
+
+      <label>Tickets</label>
+      <input type="number" id="ticketCount" value="1" min="1">
+
+      <label>Add-ons</label>
+      <div class="addons">
+        <label><input type="checkbox" value="200" data-name="Food"> Food (200)</label>
+        <label><input type="checkbox" value="150" data-name="VIP"> VIP Access (150)</label>
+        <label><input type="checkbox" value="100" data-name="Drinks"> Drinks (100)</label>
+      </div>
+
+      <button onclick="addToCart()">Add Event</button>
+    </section>
+
+    <!-- ===== Cart ===== -->
+    <section class="budget-card">
+      <h3>Selected Events</h3>
+
+      <table id="cartTable">
+        <thead>
+          <tr>
+            <th>Event</th>
+            <th>Tickets</th>
+            <th>Add-ons</th>
+            <th>Price</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <div class="total-box">
+        Total: <span id="totalCost">0</span> EGP
+      </div>
+    </section>
+
+    <!-- ===== Create Your Event ===== -->
+    <section class="budget-card">
+      <h2>Create Your Own Event</h2>
+
+      <label>Location</label>
+      <select id="eventLocation">
+        <option value="4000">Alexandria (4000 EGP)</option>
+        <option value="5000">Cairo (5000 EGP)</option>
+        <option value="6000"> Giza (6000 EGP)</option>
+        <option value="7000"> Sharm El Sheikh (7000 EGP)</option>
+      </select>
+
+      <label>Seats</label>
+      <select id="seatCount">
+        <option value="2000">200 Seats (2000 EGP)</option>
+        <option value="4000">500 Seats (5000 EGP)</option>
+        <option value="6000">700 Seats (7000 EGP)</option>
+        <option value="8000">1000 Seats (10000 EGP)</option>
+      </select>
+
+      <label>Extras</label>
+      <div class="creation-addons">
+        <label><input type="checkbox" value="1500"> Sound System(1200)</label>
+        <label><input type="checkbox" value="1200"> Lighting(1500)</label>
+        <label><input type="checkbox" value="1800"> Staff(1800)</label>
+      </div>
+
+      <button onclick="calculateEventCreation()">Calculate Cost</button>
+
+      <div class="creation-total">
+        Total: <span id="creationTotal">0</span> EGP
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER SECTION ========== -->
+  <footer id="site-footer">
+
+    <div class="footer-content">
+
+      <section class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#" title="Privacy Policy">Privacy Policy</a></li>
+          <li><a href="#" title="Terms of Service">Terms of Service</a></li>
+        </ul>
+      </section>
+
+      <section class="footer-contact">
+        <h3>Contact</h3>
+        <address>
+          Email:
+          <a href="mailto:info@eventsx.com" title="Send Email to EventsX">
+            info@eventsx.com
+          </a>
+        </address>
+      </section>
+
+      <section class="footer-social">
+        <h3>Follow Us</h3>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a> |
+        <a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a> |
+        <a href="https://www.twitter.com" target="_blank" rel="noopener">Twitter</a>
+      </section>
+    </div>
+
+    <section class="footer-copyright">
+      <p>
+        © 2025 EventsX. All rights reserved.
+        <br>
+        Last Updated:
+        <time datetime="2025-01-05">January 2025</time>
+      </p>
+    </section>
+
+  </footer>
+  <!-- ========== END FOOTER SECTION ========== -->
+
+  <!-- External JS ONLY -->
+  <script src="scripts/budget-calculator.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+Technologies Used in the Project
+HTML (Structure)
+HTML was used to build the main structure of the EventsX website. It defines the layout and content of all pages, including the home page, events page, registration form, budget calculator, and confirmation page. Semantic HTML elements such as header, nav, main, section, article, and footer were used to organize the content clearly, improve readability, and enhance accessibility. Forms were created using HTML to collect user information such as name, email, phone number, selected event, and number of tickets.
+CSS (Design & Layout)
+CSS was used to style the website and give it a consistent and professional appearance. It controls colors, fonts, spacing, alignment, and overall layout across all pages. CSS was also used to create responsive designs that adapt to different screen sizes using media queries. Visual effects such as hover states, transitions, and card layouts were applied to improve user experience and make the interface more interactive and visually appealing.
+JavaScript (Interactivity & Logic)
+JavaScript was used to add dynamic behavior and interactivity to the website. It handles tasks such as displaying events dynamically, filtering events based on user input, calculating the total price according to the selected event and number of tickets, and showing available tickets when an event is selected. JavaScript also performs client-side form validation to ensure correct input before submission and communicates with the backend using fetch to retrieve event data from the server.
